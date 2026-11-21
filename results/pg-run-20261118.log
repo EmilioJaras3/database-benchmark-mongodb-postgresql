@@ -1,0 +1,492 @@
+Resume preflight passed: preserving 90 valid existing rows.
+ Container database-benchmark-cadvisor-1  Starting
+ Container database-benchmark-mongo-profile-a-1  Starting
+ Container database-benchmark-postgres-profile-a-1  Starting
+ Container database-benchmark-node-exporter-1  Starting
+ Container database-benchmark-prometheus-1  Starting
+ Container database-benchmark-postgres-profile-a-1  Started
+ Container database-benchmark-node-exporter-1  Started
+ Container database-benchmark-cadvisor-1  Started
+ Container database-benchmark-prometheus-1  Started
+ Container database-benchmark-mongo-profile-a-1  Started
+Readiness checks passed for PROFILE_A_BASELINE: MongoDB and PostgreSQL each contain 500000 orders; cAdvisor and Node Exporter are up.
+mongodb PROFILE_A_BASELINE Q1 concurrency=1 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=1 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=1 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=10 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=10 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=10 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=50 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=50 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=50 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=1 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=1 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=1 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=10 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=10 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=10 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=50 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=50 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=50 run=3: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q1 concurrency=1 run=1: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q1 concurrency=1 run=2: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q1 concurrency=1 run=3: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q1 concurrency=10 run=1: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q1 concurrency=10 run=2: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q1 concurrency=10 run=3: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q1 concurrency=50 run=1: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q1 concurrency=50 run=2: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q1 concurrency=50 run=3: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q2 concurrency=1 run=1: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q2 concurrency=1 run=2: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q2 concurrency=1 run=3: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q2 concurrency=10 run=1: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q2 concurrency=10 run=2: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q2 concurrency=10 run=3: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q2 concurrency=50 run=1: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q2 concurrency=50 run=2: already recorded; skipping
+postgresql PROFILE_A_BASELINE Q2 concurrency=50 run=3: already recorded; skipping
+ Container database-benchmark-mongo-profile-a-1  Stopping
+ Container database-benchmark-postgres-profile-a-1  Stopping
+ Container database-benchmark-postgres-profile-a-1  Stopped
+ Container database-benchmark-mongo-profile-a-1  Stopped
+ Container database-benchmark-prometheus-1  Running
+ Container database-benchmark-cadvisor-1  Running
+ Container database-benchmark-node-exporter-1  Running
+ Container database-benchmark-postgres-profile-b-1  Starting
+ Container database-benchmark-mongo-profile-b-1  Starting
+ Container database-benchmark-mongo-profile-b-1  Started
+ Container database-benchmark-postgres-profile-b-1  Started
+Readiness checks passed for PROFILE_B_MEDIUM: MongoDB and PostgreSQL each contain 500000 orders; cAdvisor and Node Exporter are up.
+mongodb PROFILE_B_MEDIUM Q1 concurrency=1 run=1: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q1 concurrency=1 run=2: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q1 concurrency=1 run=3: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q1 concurrency=10 run=1: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q1 concurrency=10 run=2: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q1 concurrency=10 run=3: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q1 concurrency=50 run=1: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q1 concurrency=50 run=2: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q1 concurrency=50 run=3: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q2 concurrency=1 run=1: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q2 concurrency=1 run=2: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q2 concurrency=1 run=3: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q2 concurrency=10 run=1: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q2 concurrency=10 run=2: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q2 concurrency=10 run=3: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q2 concurrency=50 run=1: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q2 concurrency=50 run=2: already recorded; skipping
+mongodb PROFILE_B_MEDIUM Q2 concurrency=50 run=3: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q1 concurrency=1 run=1: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q1 concurrency=1 run=2: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q1 concurrency=1 run=3: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q1 concurrency=10 run=1: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q1 concurrency=10 run=2: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q1 concurrency=10 run=3: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q1 concurrency=50 run=1: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q1 concurrency=50 run=2: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q1 concurrency=50 run=3: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q2 concurrency=1 run=1: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q2 concurrency=1 run=2: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q2 concurrency=1 run=3: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q2 concurrency=10 run=1: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q2 concurrency=10 run=2: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q2 concurrency=10 run=3: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q2 concurrency=50 run=1: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q2 concurrency=50 run=2: already recorded; skipping
+postgresql PROFILE_B_MEDIUM Q2 concurrency=50 run=3: already recorded; skipping
+ Container database-benchmark-postgres-profile-b-1  Stopping
+ Container database-benchmark-mongo-profile-b-1  Stopping
+ Container database-benchmark-postgres-profile-b-1  Stopped
+ Container database-benchmark-mongo-profile-b-1  Stopped
+ Container database-benchmark-node-exporter-1  Running
+ Container database-benchmark-cadvisor-1  Running
+ Container database-benchmark-prometheus-1  Running
+ Container database-benchmark-postgres-profile-c-1  Starting
+ Container database-benchmark-mongo-profile-c-1  Starting
+ Container database-benchmark-postgres-profile-c-1  Started
+ Container database-benchmark-mongo-profile-c-1  Started
+Readiness checks passed for PROFILE_C_SEVERE: MongoDB and PostgreSQL each contain 500000 orders; cAdvisor and Node Exporter are up.
+mongodb PROFILE_C_SEVERE Q1 concurrency=1 run=1: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q1 concurrency=1 run=2: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q1 concurrency=1 run=3: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q1 concurrency=10 run=1: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q1 concurrency=10 run=2: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q1 concurrency=10 run=3: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q1 concurrency=50 run=1: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q1 concurrency=50 run=2: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q1 concurrency=50 run=3: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q2 concurrency=1 run=1: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q2 concurrency=1 run=2: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q2 concurrency=1 run=3: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q2 concurrency=10 run=1: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q2 concurrency=10 run=2: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q2 concurrency=10 run=3: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q2 concurrency=50 run=1: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q2 concurrency=50 run=2: already recorded; skipping
+mongodb PROFILE_C_SEVERE Q2 concurrency=50 run=3: already recorded; skipping
+WSL2 cache flush completed before repetition 1/3.
+postgresql PROFILE_C_SEVERE Q1 concurrency=1 run=1: spill
+WSL2 cache flush completed before repetition 2/3.
+postgresql PROFILE_C_SEVERE Q1 concurrency=1 run=2: spill
+WSL2 cache flush completed before repetition 3/3.
+run=3 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing
+postgresql PROFILE_C_SEVERE Q1 concurrency=1 run=3: error
+WSL2 cache flush completed before repetition 1/3.
+run=1 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing,worker_forced_shutdown,worker_result_missing
+postgresql PROFILE_C_SEVERE Q1 concurrency=10 run=1: error
+WSL2 cache flush completed before repetition 2/3.
+run=2 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing,worker_forced_shutdown,worker_result_missing
+postgresql PROFILE_C_SEVERE Q1 concurrency=10 run=2: error
+WSL2 cache flush completed before repetition 3/3.
+run=3 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing,worker_forced_shutdown,worker_result_missing
+postgresql PROFILE_C_SEVERE Q1 concurrency=10 run=3: error
+WSL2 cache flush completed before repetition 1/3.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+run=1 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing,worker_query_failed
+postgresql PROFILE_C_SEVERE Q1 concurrency=50 run=1: error
+WSL2 cache flush completed before repetition 2/3.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+run=2 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing,worker_query_failed
+postgresql PROFILE_C_SEVERE Q1 concurrency=50 run=2: error
+WSL2 cache flush completed before repetition 3/3.
+run=3 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing,worker_forced_shutdown,worker_result_missing
+postgresql PROFILE_C_SEVERE Q1 concurrency=50 run=3: error
+WSL2 cache flush completed before repetition 1/3.
+[WORKER QUERY ERROR] OperationalError: consuming input failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+run=1 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing,worker_query_failed
+postgresql PROFILE_C_SEVERE Q2 concurrency=1 run=1: error
+WSL2 cache flush completed before repetition 2/3.
+run=2 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing
+postgresql PROFILE_C_SEVERE Q2 concurrency=1 run=2: error
+WSL2 cache flush completed before repetition 3/3.
+run=3 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing
+postgresql PROFILE_C_SEVERE Q2 concurrency=1 run=3: error
+WSL2 cache flush completed before repetition 1/3.
+run=1 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing
+postgresql PROFILE_C_SEVERE Q2 concurrency=10 run=1: error
+WSL2 cache flush completed before repetition 2/3.
+run=2 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing
+postgresql PROFILE_C_SEVERE Q2 concurrency=10 run=2: error
+WSL2 cache flush completed before repetition 3/3.
+run=3 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing
+postgresql PROFILE_C_SEVERE Q2 concurrency=10 run=3: error
+WSL2 cache flush completed before repetition 1/3.
+run=1 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing,worker_forced_shutdown,worker_result_missing
+postgresql PROFILE_C_SEVERE Q2 concurrency=50 run=1: error
+WSL2 cache flush completed before repetition 2/3.
+run=2 status=error reason_codes=cpu_telemetry_missing,rss_telemetry_missing,worker_forced_shutdown,worker_result_missing
+postgresql PROFILE_C_SEVERE Q2 concurrency=50 run=2: error
+WSL2 cache flush completed before repetition 3/3.
+run=3 status=error reason_codes=worker_forced_shutdown,worker_readiness_timeout,worker_unreaped
+postgresql PROFILE_C_SEVERE Q2 concurrency=50 run=3: error
+A benchmark worker remained alive after termination; stopping this scenario.
+ Container database-benchmark-mongo-profile-c-1 Stopping 
+ Container database-benchmark-postgres-profile-c-1 Stopping 
+ Container database-benchmark-postgres-profile-c-1 Stopped 
+ Container database-benchmark-mongo-profile-c-1 Stopped 
+ Container database-benchmark-prometheus-1 Stopping 
+ Container database-benchmark-node-exporter-1 Stopping 
+ Container database-benchmark-cadvisor-1 Stopping 
+ Container database-benchmark-node-exporter-1 Stopped 
+ Container database-benchmark-prometheus-1 Stopped 
+ Container database-benchmark-cadvisor-1 Stopped 
