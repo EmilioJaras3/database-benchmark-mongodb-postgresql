@@ -1,0 +1,41 @@
+Resume preflight passed: preserving 54 valid existing rows.
+ Container database-benchmark-node-exporter-1 Starting 
+ Container database-benchmark-mongo-profile-a-1 Starting 
+ Container database-benchmark-cadvisor-1 Starting 
+ Container database-benchmark-postgres-profile-a-1 Starting 
+ Container database-benchmark-prometheus-1 Starting 
+ Container database-benchmark-node-exporter-1 Started 
+ Container database-benchmark-mongo-profile-a-1 Started 
+ Container database-benchmark-cadvisor-1 Started 
+ Container database-benchmark-postgres-profile-a-1 Started 
+ Container database-benchmark-prometheus-1 Started 
+Readiness checks passed for PROFILE_A_BASELINE: MongoDB and PostgreSQL each contain 500000 orders; cAdvisor and Node Exporter are up.
+mongodb PROFILE_A_BASELINE Q1 concurrency=1 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=1 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=1 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=10 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=10 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=10 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=50 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=50 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q1 concurrency=50 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=1 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=1 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=1 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=10 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=10 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=10 run=3: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=50 run=1: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=50 run=2: already recorded; skipping
+mongodb PROFILE_A_BASELINE Q2 concurrency=50 run=3: already recorded; skipping
+WSL2 cache flush failed; stopping before measurement.
+ Container database-benchmark-mongo-profile-a-1 Stopping 
+ Container database-benchmark-postgres-profile-a-1 Stopping 
+ Container database-benchmark-postgres-profile-a-1 Stopped 
+ Container database-benchmark-mongo-profile-a-1 Stopped 
+ Container database-benchmark-cadvisor-1 Stopping 
+ Container database-benchmark-node-exporter-1 Stopping 
+ Container database-benchmark-prometheus-1 Stopping 
+ Container database-benchmark-node-exporter-1 Stopped 
+ Container database-benchmark-cadvisor-1 Stopped 
+ Container database-benchmark-prometheus-1 Stopped 

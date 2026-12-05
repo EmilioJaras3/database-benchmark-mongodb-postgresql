@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-label="Maximum RSS vs concurrency">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-label="Memoria residente frente a la concurrencia">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="500" y="30" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold">Maximum RSS vs concurrency</text>
-<text x="500" y="680" text-anchor="middle" font-family="sans-serif" font-size="14">Concurrency (workers)</text>
-<text x="20" y="300" text-anchor="middle" font-family="sans-serif" font-size="14" transform="rotate(-90 20 300)">Maximum RSS (MB)</text>
+<text x="500" y="30" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold">Memoria residente frente a la concurrencia</text>
+<text x="500" y="680" text-anchor="middle" font-family="sans-serif" font-size="14">Concurrencia (clientes)</text>
+<text x="20" y="300" text-anchor="middle" font-family="sans-serif" font-size="14" transform="rotate(-90 20 300)">RSS máximo muestreado (MiB)</text>
 <line x1="85" y1="525.00" x2="965" y2="525.00" stroke="#e2e8f0"/>
 <text x="75" y="530.00" text-anchor="end" font-family="sans-serif" font-size="12" fill="#334155">0.00</text>
 <line x1="85" y1="410.00" x2="965" y2="410.00" stroke="#e2e8f0"/>
