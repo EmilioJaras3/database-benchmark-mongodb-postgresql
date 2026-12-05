@@ -506,3 +506,37 @@ Tablas detalladas del CSV final (E001). Se muestran las tres repeticiones por ce
 - `postgresql PROFILE_C_SEVERE Q2 concurrency=50 run=1: cpu_telemetry_missing,rss_telemetry_missing,worker_forced_shutdown,worker_result_missing`
 - `postgresql PROFILE_C_SEVERE Q2 concurrency=50 run=2: cpu_telemetry_missing,rss_telemetry_missing,worker_forced_shutdown,worker_result_missing`
 - `postgresql PROFILE_C_SEVERE Q2 concurrency=50 run=3: worker_forced_shutdown,worker_readiness_timeout,worker_unreaped`
+
+
+## Anexo B. Evidencia histórica recuperada
+
+Se contrastaron seis logs intermedios de PostgreSQL con el CSV final por motor, perfil, consulta, concurrencia y repetición. Coinciden 20 claves únicas: 6 en A (3 spill, 3 error) y 14 en B (4 spill, 10 error). Son corridas ya incluidas en la matriz, no mediciones nuevas.
+
+Los registros documentan cierres inesperados de conexión, errores de entrada/salida, telemetría faltante y vaciados de caché completados. task-1398.log registra un fallo de lectura de bloques; task-1477.log registra un cierre forzado de un proceso del runner.
+
+Los estados corroboran el registro del runner, no la causa raíz ni un OOM. No se suman mensajes de vaciado a los 18 del log parcial citado en la sección 2 sin verificar su correspondencia y posibles reintentos. No se recuperaron planes ni inventario del host.
+
+El cuadro identifica los logs locales de origen sin adjuntar su contenido. A = PROFILE_A_BASELINE; B = PROFILE_B_MEDIUM.
+
+| Perfil | Consulta | Clientes | Rep. | Estado CSV | ID de task-N.log |
+|---|---|---:|---:|---|---|
+| A | Q1 | 1 | 1 | spill | 1093 |
+| A | Q1 | 1 | 2 | spill | 1093 |
+| A | Q1 | 1 | 3 | spill | 1093 |
+| A | Q1 | 10 | 1 | error | 1093 |
+| A | Q1 | 10 | 2 | error | 1211 |
+| A | Q1 | 10 | 3 | error | 1281 |
+| B | Q1 | 1 | 1 | spill | 1398 |
+| B | Q1 | 1 | 2 | spill | 1398 |
+| B | Q1 | 1 | 3 | spill | 1398 |
+| B | Q1 | 10 | 1 | error | 1398 |
+| B | Q1 | 10 | 2 | spill | 1477 |
+| B | Q1 | 10 | 3 | error | 1477 |
+| B | Q1 | 50 | 1 | error | 1477 |
+| B | Q2 | 1 | 3 | error | 1536 |
+| B | Q2 | 10 | 1 | error | 1536 |
+| B | Q2 | 10 | 2 | error | 1536 |
+| B | Q2 | 10 | 3 | error | 1536 |
+| B | Q2 | 50 | 1 | error | 1536 |
+| B | Q2 | 50 | 2 | error | 1536 |
+| B | Q2 | 50 | 3 | error | 1536 |
